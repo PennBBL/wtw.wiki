@@ -2,7 +2,7 @@ Welcome to the wtw wiki!
 
 ***
 # Subjects  
-Data pulled from two studies, NODRA and GRMPY.  
+Data for Willingness to Wait (WTW) are pulled from two studies, NODRA and GRMPY.  
   
 As of 09/25/2018, there are 100 subjects from NODRA and 145 from GRMPY. 8 of these subjects completed both studies, so the current N is 100+145-8=237.
 
