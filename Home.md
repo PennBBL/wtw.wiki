@@ -1,5 +1,6 @@
-Welcome to the wtw wiki!
-
+**Author:** Min Kang (minskang@sas.upenn.edu)  
+**Date:** October 26, 2018  
+  
 ***
 # Subjects  
 Data for Willingness to Wait (WTW) are pulled from two studies, NODRA and GRMPY.  
